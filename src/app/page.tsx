@@ -31,16 +31,23 @@ export default function Home() {
               display: 'flex',
               flexDirection: 'column',
               gap: '0.25rem',
-              color: '#602916',
+              color: '#403020',
             }}
           >
             <h2 style={{ fontSize: '3rem', fontWeight: 800 }}>Amar Assim</h2>
-            <h4 style={{ fontSize: '1rem' }}>O amor que fica, na dissonância e harmonia.</h4>
+            <h4 style={{ fontSize: '1rem', color: '#40302075' }}>
+              O amor que fica, na dissonância e harmonia.
+            </h4>
           </div>
           <Menu selectedButton={selectedButton} setSelectedButton={setSelectedButton} />
           <div
             id="social-media-buttons-container"
-            style={{ display: 'flex', flexDirection: 'row', gap: '0.5rem' }}
+            style={{
+              display: 'flex',
+              flexDirection: 'row',
+              gap: '0.5rem',
+              justifyContent: 'flex-end',
+            }}
           >
             <button>
               <InstagramIcon />
@@ -63,15 +70,14 @@ export default function Home() {
           gap: '0.75rem',
           width: '900px',
           textAlign: 'start',
-          backgroundColor: '#602916',
           padding: '0.5rem',
           borderRadius: '10px',
         }}
       >
-        <h4 style={{ fontSize: '1.25rem', fontWeight: 600, color: '#FFFFFF' }}>
+        <h4 style={{ fontSize: '1.25rem', fontWeight: 600, color: '#403020' }}>
           Matilde apresenta “Amar Assim” - o amor que fica, na dissonância e harmonia.
         </h4>
-        <p style={{ color: '#FFF' }}>
+        <p style={{ color: '#40302075' }}>
           Depois do single *“Fim do Mundo”*, Matilde abre um novo capítulo da sua jornada musical
           com *“Amar Assim”*, uma balada pop em português que fala sobre amar de forma inteira -
           fogo e calma, risos e paciência. Com uma sonoridade delicada e emocional, *“Amar Assim”*

@@ -1,3 +1,5 @@
+import { Button } from '@chakra-ui/react';
+
 export type MenuButtonId = 'about_matilde' | 'about_song' | 'images' | 'contacts';
 
 interface MenuButton {
@@ -32,18 +34,18 @@ const Menu = ({ selectedButton, setSelectedButton }: MenuProps) => {
     >
       {buttons.map((button) => {
         return (
-          <button
+          <Button
             key={button.id}
             id={button.id}
             onClick={() => setSelectedButton(button.id)}
-            style={{
-              backgroundColor: '#e7d0b5',
-              borderRadius: '0.5rem',
-              padding: '0.5rem 0.75rem',
-            }}
+            color="#E6E2DC"
+            borderRadius="0.5rem"
+            padding="0.5rem 0.75rem"
+            backgroundColor="#311E0B75"
+            _hover={{ backgroundColor: '#311E0B' }}
           >
             {button.label}
-          </button>
+          </Button>
         );
       })}
     </section>
