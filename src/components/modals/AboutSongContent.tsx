@@ -1,24 +1,146 @@
-import { VStack, Text } from '@chakra-ui/react';
+import { VStack, Box, Heading, Text } from '@chakra-ui/react';
 
 const AboutSongContent = () => {
   return (
     <VStack
       id="about-song-container"
       data-testid="about-song-container"
-      align="start"
-      spacing={{ base: 2, md: 3, lg: 3 }}
-      fontSize={{ base: '0.75rem', md: '0.875rem', lg: '1rem' }}
+      align="stretch"
+      spacing={{ base: 3, md: 4, lg: 4 }}
+      width="100%"
     >
-      <Text>
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt
-        ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-        ullamco laboris nisi ut aliquip ex ea commodo consequat.
-      </Text>
-      <Text>
-        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
-        nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
-        deserunt mollit anim id est laborum.
-      </Text>
+      {/* Audio Player */}
+      <Box
+        as="audio"
+        id="song-audio-player"
+        data-testid="song-audio-player"
+        controls
+        controlsList="nodownload noplaybackrate"
+        onContextMenu={(e: React.MouseEvent) => e.preventDefault()}
+        width="100%"
+        src="/audio/matilde-amar-assim-master.wav"
+        sx={{
+          width: '100%',
+          '&::-webkit-media-controls-panel': {
+            backgroundColor: 'brand.lightBeige',
+          },
+        }}
+      />
+
+      {/* Fixed Title */}
+      <Heading
+        as="h4"
+        fontSize={{ base: '0.875rem', md: '1rem', lg: '1.125rem' }}
+        fontWeight={600}
+        color="brand.darkBrown"
+      >
+        Amar Assim
+      </Heading>
+
+      {/* Scrollable Lyrics Container */}
+      <Box
+        id="lyrics-container"
+        data-testid="lyrics-container"
+        maxHeight={{ base: '60vh', md: '60vh', lg: '350px' }}
+        overflowY="auto"
+        width="100%"
+      >
+        <Text
+          fontSize={{ base: '0.75rem', md: '0.875rem', lg: '1rem' }}
+          color="brand.darkBrownAlpha"
+          whiteSpace="pre-line"
+          width="100%"
+        >
+          {`[Verso 1]
+Eu decoro as tuas datas
+E celebro as tuas faixas
+Vejo a alma nas palavras
+Traçadas no teu jeito
+
+Pergunto pelo que te move
+E anseio pelo toque
+E só sei
+Amar Assim
+
+[Refrão]
+Eu sei que nem sempre
+Me fez feliz
+Mas eu só sei
+Amar Assim
+
+É legado que corre
+Dentro de mim
+Que me faz
+Amar Assim
+
+Já me fechei e sofri
+E depois percebi
+Que eu só quero
+Amar Assim
+
+E é clichê, mas um dia
+Sei que vou ter
+Alguém que quer
+Amar Assim
+
+[Verso 2]
+As tuas dores são as minhas
+A solução está na partilha
+Sermos o que alivia
+E um dia criar vida
+
+Conversar e ir ao pão
+Sussurrrar no serão
+Responder às picardias
+Tão bem que só nos rimos
+
+Gosto do compromisso
+E este eu faço comigo
+
+[Refrão]
+Eu sei que nem sempre
+Me fez feliz
+Mas eu só sei
+Amar Assim
+
+É legado que corre
+Dentro de mim
+Que me faz
+Amar Assim
+
+Já me fechei e sofri
+E depois percebi
+Que eu só quero
+Amar Assim
+
+E é clichê, mas um dia
+Sei que vou ter
+Alguém que quer
+Amar Assim
+
+[Bridge]
+Amar Assim,
+Vou amar assim
+Amar Assim
+Só sei
+
+Amar Assim,
+Vou amar assim
+Amar Assim
+Só sei
+
+[Outro]
+Que há um tudo
+No futuro há mais
+E o meu escudo
+Aguarda o ritmo da paz
+
+E é um sonho
+Ainda nenhum foi capaz
+Mas tenho em mim
+Tudo o que um dia darás`}
+        </Text>
+      </Box>
     </VStack>
   );
 };

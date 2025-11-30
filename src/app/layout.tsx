@@ -28,8 +28,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={`${montserrat.variable} ${rufina.variable}`}>
+    <html lang="en" className={`${montserrat.variable} ${rufina.variable}`}>
+      <body>
         <Providers>{children}</Providers>
       </body>
     </html>

@@ -30,6 +30,14 @@ const theme = extendTheme({
       body: {
         bg: 'brand.creamBg',
       },
+      // Hide scrollbars globally while keeping scroll functionality
+      '*::-webkit-scrollbar': {
+        display: 'none',
+      },
+      '*': {
+        scrollbarWidth: 'none',
+        msOverflowStyle: 'none',
+      },
     },
   },
 });

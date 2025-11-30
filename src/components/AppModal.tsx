@@ -6,7 +6,7 @@ import {
   ModalHeader,
   ModalOverlay,
 } from '@chakra-ui/react';
-import { ReactNode } from 'react';
+import { ReactNode, useEffect } from 'react';
 
 interface AppModalProps {
   isOpen: boolean;
@@ -16,6 +16,17 @@ interface AppModalProps {
 }
 
 const AppModal = ({ isOpen, onClose, title, children }: AppModalProps) => {
+  // Stop all audio elements when modal closes
+  useEffect(() => {
+    if (!isOpen) {
+      const audioElements = document.querySelectorAll('audio');
+      audioElements.forEach((audio) => {
+        audio.pause();
+        audio.currentTime = 0;
+      });
+    }
+  }, [isOpen]);
+
   return (
     <Modal
       isCentered
