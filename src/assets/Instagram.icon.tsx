@@ -1,8 +1,19 @@
-const InstagramIcon = () => {
+import { useBreakpointValue } from '@chakra-ui/react';
+
+interface InstagramIconProps {
+  size?: string | Record<string, string>;
+}
+
+const InstagramIcon = ({ size = "26px" }: InstagramIconProps) => {
+  // Use Chakra's hook to resolve responsive values based on current breakpoint
+  const iconSize = useBreakpointValue(
+    typeof size === 'string' ? { base: size } : size
+  ) || '26px';
+
   return (
     <svg
-      width="26px"
-      height="26px"
+      width={iconSize}
+      height={iconSize}
       viewBox="0 0 32 32"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"

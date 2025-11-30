@@ -1,6 +1,17 @@
-const TikTokIcon = () => {
+import { useBreakpointValue } from '@chakra-ui/react';
+
+interface TikTokIconProps {
+  size?: string | Record<string, string>;
+}
+
+const TikTokIcon = ({ size = "22px" }: TikTokIconProps) => {
+  // Use Chakra's hook to resolve responsive values based on current breakpoint
+  const iconSize = useBreakpointValue(
+    typeof size === 'string' ? { base: size } : size
+  ) || '22px';
+
   return (
-    <svg width="22px" height="22px" viewBox="0 0 250 250" xmlns="http://www.w3.org/2000/svg">
+    <svg width={iconSize} height={iconSize} viewBox="0 0 250 250" xmlns="http://www.w3.org/2000/svg">
       <path
         d="M25 0h200c13.808 0 25 11.192 25 25v200c0 13.808-11.192 25-25 25H25c-13.808 0-25-11.192-25-25V25C0 11.192 11.192 0 25 0z"
         fill="#010101"

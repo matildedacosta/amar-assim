@@ -38,7 +38,7 @@ export default function Home() {
         mx="auto"
         px={{ base: 10, md: 24, lg: 50 }}
         py={{ base: 9, md: 8 }}
-        spacing={{ base: 1.5, md: 4, lg: 6 }}
+        spacing={{ base: 2.5, md: 4, lg: 6 }}
       >
         {/* Upper Section: Cover Art + Title + Menu + Social Media */}
         <Flex
@@ -47,30 +47,23 @@ export default function Home() {
           data-testid="main-content"
           align="center"
           justify="space-between"
-          gap={{ base: 3, md: 6, lg: 8 }}
+          gap={{ base: 4, md: 6, lg: 8 }}
           direction={{ base: 'column', lg: 'row' }}
           width="100%"
         >
-          <VStack
-            id="cover-and-social-media-section"
-            data-testid="cover-section"
-            spacing={2}
-            flexShrink={0}
-          >
-            <Image
-              rounded="md"
-              src={'/matilde-amar-assim-cover-art.jpeg'}
-              alt="Matilde Amar Assim"
-              width={{ base: '120px', md: '350px', lg: '500px' }}
-              id="cover-image"
-              data-testid="cover-image"
-            />
-          </VStack>
+          <Image
+            rounded="md"
+            src={'/matilde-amar-assim-cover-art.jpeg'}
+            alt="Matilde Amar Assim"
+            width={{ base: '120px', md: '350px', lg: '500px' }}
+            id="cover-image"
+            data-testid="cover-image"
+          />
 
           <VStack
             id="content-section"
             data-testid="content-section"
-            spacing={{ base: 1.5, md: 3, lg: 5 }}
+            spacing={{ base: 2.5, md: 4, lg: 6 }}
             align="stretch"
             flex="1"
             minW="0"
@@ -81,7 +74,7 @@ export default function Home() {
               data-testid="title-container"
               spacing={{ base: 1, md: 2, lg: 2 }}
               color="brand.darkBrown"
-              align="flex-start"
+              align={{ base: 'center', lg: 'flex-start' }}
             >
               <Heading
                 as="h1"
@@ -108,7 +101,7 @@ export default function Home() {
             <VStack
               id="menu-and-social-container"
               data-testid="menu-and-social-container"
-              spacing={{ base: 1, md: 2, lg: 2 }}
+              spacing={{ base: 2, md: 4, lg: 4 }}
               width="100%"
               align="stretch"
             >
@@ -117,12 +110,12 @@ export default function Home() {
               <HStack
                 id="social-media-buttons-container"
                 data-testid="social-media-buttons"
-                spacing={{ base: 1 }}
+                spacing={{ base: 1, md: 2 }}
                 justify="flex-end"
               >
                 <IconButton
                   aria-label="Instagram"
-                  icon={<InstagramIcon />}
+                  icon={<InstagramIcon size={{ base: '18px', md: '24px', lg: '28px' }} />}
                   variant="ghost"
                   id="instagram-button"
                   data-testid="instagram-button"
@@ -135,12 +128,11 @@ export default function Home() {
                   minH="auto"
                   height="auto"
                   width="auto"
-                  fontSize={{ base: '1.5rem', md: '2rem', lg: '2.25rem' }}
                   _hover={{ bg: 'transparent' }}
                 />
                 <IconButton
                   aria-label="TikTok"
-                  icon={<TikTokIcon />}
+                  icon={<TikTokIcon size={{ base: '16px', md: '22px', lg: '24px' }} />}
                   variant="ghost"
                   id="tiktok-button"
                   data-testid="tiktok-button"
@@ -153,7 +145,6 @@ export default function Home() {
                   minH="auto"
                   height="auto"
                   width="auto"
-                  fontSize={{ base: '1.5rem', md: '2rem', lg: '2.25rem' }}
                   _hover={{ bg: 'transparent' }}
                 />
               </HStack>
