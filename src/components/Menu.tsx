@@ -1,4 +1,4 @@
-import { Button } from '@chakra-ui/react';
+import { Button, SimpleGrid } from '@chakra-ui/react';
 
 export type MenuButtonId = 'about_matilde' | 'about_song' | 'images' | 'contacts';
 
@@ -21,34 +21,34 @@ const Menu = ({ selectedButton, setSelectedButton }: MenuProps) => {
   ];
 
   return (
-    <section
+    <SimpleGrid
       id="nav-bar-section"
-      style={{
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '0.5rem',
-        height: '100%',
-        justifyContent: 'space-between',
-        width: '330px',
-      }}
+      data-testid="nav-bar-section"
+      columns={{ base: 2, lg: 1 }}
+      spacing={2}
+      width="100%"
     >
       {buttons.map((button) => {
         return (
           <Button
             key={button.id}
             id={button.id}
+            data-testid={`menu-button-${button.id}`}
             onClick={() => setSelectedButton(button.id)}
-            color="#E6E2DC"
+            color="brand.lightBeige"
             borderRadius="0.5rem"
-            padding="0.5rem 0.75rem"
-            backgroundColor="#311E0B75"
-            _hover={{ backgroundColor: '#311E0B' }}
+            padding={{ base: '0.25rem 0.5rem', md: '0.5rem 0.75rem', lg: '0.75rem 1rem' }}
+            backgroundColor="brand.veryDarkBrownAlpha"
+            _hover={{ backgroundColor: 'brand.veryDarkBrown' }}
+            width="100%"
+            height={{ base: '1.75rem', md: '2.5rem', lg: '3.5rem' }}
+            fontSize={{ base: '0.875rem', md: '1rem', lg: '1.125rem' }}
           >
             {button.label}
           </Button>
         );
       })}
-    </section>
+    </SimpleGrid>
   );
 };
 

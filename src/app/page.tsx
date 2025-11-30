@@ -1,6 +1,15 @@
 'use client';
-import { Image } from '@chakra-ui/react';
-import styles from './page.module.css';
+import {
+  Box,
+  Flex,
+  VStack,
+  HStack,
+  Heading,
+  Text,
+  Image,
+  IconButton,
+  Divider,
+} from '@chakra-ui/react';
 import TikTokIcon from '@/assets/TikTok.icon';
 import InstagramIcon from '@/assets/Instagram.icon';
 import Menu, { MenuButtonId } from '@/components/Menu';
@@ -11,86 +20,200 @@ export default function Home() {
   const [selectedButton, setSelectedButton] = useState<MenuButtonId | undefined>(undefined);
 
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <section
-          id="cover-and-social-media-section"
-          style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}
-        >
-          <Image rounded="md" src={'/cover_art.png'} alt="Matilde Amar Assim" width="500px" />
-        </section>
-        <section
-          style={{
-            display: 'flex',
-            flexDirection: 'column',
-            gap: '2rem',
-          }}
-        >
-          <div
-            style={{
-              display: 'flex',
-              flexDirection: 'column',
-              gap: '0.25rem',
-              color: '#403020',
-            }}
-          >
-            <h2 style={{ fontSize: '3rem', fontWeight: 800 }}>Amar Assim</h2>
-            <h4 style={{ fontSize: '1rem', color: '#40302075' }}>
-              O amor que fica, na dissonância e harmonia.
-            </h4>
-          </div>
-          <Menu selectedButton={selectedButton} setSelectedButton={setSelectedButton} />
-          <div
-            id="social-media-buttons-container"
-            style={{
-              display: 'flex',
-              flexDirection: 'row',
-              gap: '0.5rem',
-              justifyContent: 'flex-end',
-            }}
-          >
-            <button>
-              <InstagramIcon />
-            </button>
-            <button>
-              <TikTokIcon />
-            </button>
-          </div>
-        </section>
-
-        <ContactsModal
-          isOpen={selectedButton === 'contacts'}
-          onClose={() => setSelectedButton(undefined)}
-        />
-      </main>
-      <section
-        style={{
-          display: 'flex',
-          flexDirection: 'column',
-          gap: '0.75rem',
-          width: '900px',
-          textAlign: 'start',
-          padding: '0.5rem',
-          borderRadius: '10px',
-        }}
+    <Box
+      id="page-container"
+      data-testid="page-container"
+      minH="100vh"
+      minW="100vw"
+      bg="brand.creamBg"
+    >
+      <VStack
+        id="unified-content-container"
+        data-testid="unified-content-container"
+        width="100%"
+        maxW="1400px"
+        minH="100vh"
+        align="center"
+        justify={{ base: 'flex-start', lg: 'center' }}
+        mx="auto"
+        px={{ base: 10, md: 24, lg: 50 }}
+        py={{ base: 9, md: 8 }}
+        spacing={{ base: 1.5, md: 4, lg: 6 }}
       >
-        <h4 style={{ fontSize: '1.25rem', fontWeight: 600, color: '#403020' }}>
-          Matilde apresenta “Amar Assim” - o amor que fica, na dissonância e harmonia.
-        </h4>
-        <p style={{ color: '#40302075' }}>
-          Depois do single *“Fim do Mundo”*, Matilde abre um novo capítulo da sua jornada musical
-          com *“Amar Assim”*, uma balada pop em português que fala sobre amar de forma inteira -
-          fogo e calma, risos e paciência. Com uma sonoridade delicada e emocional, *“Amar Assim”*
-          transporta-nos para um lugar de paz, de vulnerabilidade e de harmonia. É uma canção sobre
-          não baixar os nossos padrões no amor, porque amar é um compromisso, não só com os outros
-          mas também com connosco. Ao longo dos últimos anos, a Matilde tem-se afirmado como uma
-          compositora que escreve com o coração na mão, uma tradutora de emoções para canções. Hoje,
-          está pronta para criar o seu próprio espaço no mundo da música, onde cada palavra conta e
-          cada nota tem intenção. *“Amar Assim”* chega às plataformas digitais no dia 6 de janeiro
-          de 2026 e será apresentado ao vivo no concerto de estreia em Lisboa dia 23 de Janeiro na
-          x.
-        </p>
-      </section>
-    </div>
+        {/* Upper Section: Cover Art + Title + Menu + Social Media */}
+        <Flex
+          as="main"
+          id="main-content"
+          data-testid="main-content"
+          align="center"
+          justify="space-between"
+          gap={{ base: 3, md: 6, lg: 8 }}
+          direction={{ base: 'column', lg: 'row' }}
+          width="100%"
+        >
+          <VStack
+            id="cover-and-social-media-section"
+            data-testid="cover-section"
+            spacing={2}
+            flexShrink={0}
+          >
+            <Image
+              rounded="md"
+              src={'/matilde-amar-assim-cover-art.jpeg'}
+              alt="Matilde Amar Assim"
+              width={{ base: '120px', md: '350px', lg: '500px' }}
+              id="cover-image"
+              data-testid="cover-image"
+            />
+          </VStack>
+
+          <VStack
+            id="content-section"
+            data-testid="content-section"
+            spacing={{ base: 1.5, md: 3, lg: 5 }}
+            align="stretch"
+            flex="1"
+            minW="0"
+            width="100%"
+          >
+            <VStack
+              id="title-container"
+              data-testid="title-container"
+              spacing={{ base: 1, md: 2, lg: 2 }}
+              color="brand.darkBrown"
+              align="flex-start"
+            >
+              <Heading
+                as="h1"
+                variant="rufina"
+                id="main-title"
+                data-testid="main-title"
+                fontSize={{ base: '1.5rem', md: '2.25rem', lg: '2.875rem' }}
+                fontWeight={800}
+              >
+                Amar Assim
+              </Heading>
+              <Heading
+                as="h2"
+                id="subtitle"
+                data-testid="subtitle"
+                fontSize={{ base: '0.875rem', md: '0.875rem', lg: '1.125rem' }}
+                fontWeight="normal"
+                color="brand.darkBrownAlpha"
+              >
+                O amor que fica, na dissonância e harmonia.
+              </Heading>
+            </VStack>
+
+            <VStack
+              id="menu-and-social-container"
+              data-testid="menu-and-social-container"
+              spacing={{ base: 1, md: 2, lg: 2 }}
+              width="100%"
+              align="stretch"
+            >
+              <Menu selectedButton={selectedButton} setSelectedButton={setSelectedButton} />
+
+              <HStack
+                id="social-media-buttons-container"
+                data-testid="social-media-buttons"
+                spacing={{ base: 1 }}
+                justify="flex-end"
+              >
+                <IconButton
+                  aria-label="Instagram"
+                  icon={<InstagramIcon />}
+                  variant="ghost"
+                  id="instagram-button"
+                  data-testid="instagram-button"
+                  as="a"
+                  href="https://instagram.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  padding={0}
+                  minW="auto"
+                  minH="auto"
+                  height="auto"
+                  width="auto"
+                  fontSize={{ base: '1.5rem', md: '2rem', lg: '2.25rem' }}
+                  _hover={{ bg: 'transparent' }}
+                />
+                <IconButton
+                  aria-label="TikTok"
+                  icon={<TikTokIcon />}
+                  variant="ghost"
+                  id="tiktok-button"
+                  data-testid="tiktok-button"
+                  as="a"
+                  href="https://tiktok.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  padding={0}
+                  minW="auto"
+                  minH="auto"
+                  height="auto"
+                  width="auto"
+                  fontSize={{ base: '1.5rem', md: '2rem', lg: '2.25rem' }}
+                  _hover={{ bg: 'transparent' }}
+                />
+              </HStack>
+            </VStack>
+          </VStack>
+
+          <ContactsModal
+            isOpen={selectedButton === 'contacts'}
+            onClose={() => setSelectedButton(undefined)}
+          />
+        </Flex>
+
+        {/* Divider between sections */}
+        <Divider
+          id="section-divider"
+          data-testid="section-divider"
+          borderColor="brand.darkBrownAlpha"
+          borderWidth="1px"
+        />
+
+        {/* Lower Section: Description */}
+        <VStack
+          id="description-section"
+          data-testid="description-section"
+          spacing={{ base: 2, md: 3, lg: 4 }}
+          width="100%"
+          textAlign="start"
+          align="flex-start"
+        >
+          <Heading
+            as="h3"
+            id="description-title"
+            data-testid="description-title"
+            fontSize={{ base: '1rem', md: '1.125rem', lg: '1.5rem' }}
+            fontWeight={600}
+            color="brand.darkBrown"
+          >
+            Matilde apresenta "Amar Assim" - o amor que fica, na dissonância e harmonia.
+          </Heading>
+          <Text
+            id="description-text"
+            data-testid="description-text"
+            color="brand.darkBrownAlpha"
+            fontSize={{ base: '0.875rem', md: '1rem', lg: '1.125rem' }}
+          >
+            Depois do single “Fim do Mundo”, Matilde abre um novo capítulo da sua jornada musical
+            com “Amar Assim”, uma balada pop em português que fala sobre amar de forma inteira -
+            fogo e calma, risos e paciência. Com uma sonoridade delicada e emocional, “Amar Assim”
+            transporta-nos para um lugar de paz, de vulnerabilidade e de harmonia. É uma canção
+            sobre não baixar os nossos padrões no amor, porque amar é um compromisso, não só com os
+            outros mas também connosco. Ao longo dos últimos anos, entre colaborações e muita
+            escrita, a Matilde tem desenvolvido a sua voz enquanto compositora: escreve com o
+            coração na mão, uma tradutora de emoções para canções. Hoje, está pronta para criar o
+            seu próprio espaço no mundo da música, onde cada palavra conta e cada nota tem intenção.
+            “Amar Assim” chega às plataformas digitais no dia 6 de janeiro e será apresentado ao
+            vivo no concerto de estreia em Lisboa dia 23 de Janeiro no Centro Cultural de Carnide,
+            pelas 21h.
+          </Text>
+        </VStack>
+      </VStack>
+    </Box>
   );
 }

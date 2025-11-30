@@ -1,16 +1,20 @@
 import type { Metadata } from 'next';
-import { Geist, Geist_Mono } from 'next/font/google';
+import { Rufina, Montserrat } from 'next/font/google';
 import './globals.css';
-import { ChakraProvider } from '@chakra-ui/react';
+import { Providers } from '@/components/Providers';
 
-const geistSans = Geist({
-  variable: '--font-geist-sans',
+const rufina = Rufina({
+  weight: ['400', '700'],
   subsets: ['latin'],
+  variable: '--font-rufina',
+  display: 'swap',
 });
 
-const geistMono = Geist_Mono({
-  variable: '--font-geist-mono',
+const montserrat = Montserrat({
+  weight: ['400', '500', '600', '700', '800'],
   subsets: ['latin'],
+  variable: '--font-montserrat',
+  display: 'swap',
 });
 
 export const metadata: Metadata = {
@@ -25,8 +29,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>
-        <ChakraProvider>{children}</ChakraProvider>
+      <body className={`${montserrat.variable} ${rufina.variable}`}>
+        <Providers>{children}</Providers>
       </body>
     </html>
   );
