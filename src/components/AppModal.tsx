@@ -1,0 +1,44 @@
+import {
+  Modal,
+  ModalBody,
+  ModalCloseButton,
+  ModalContent,
+  ModalHeader,
+  ModalOverlay,
+} from '@chakra-ui/react';
+import { ReactNode } from 'react';
+
+interface AppModalProps {
+  isOpen: boolean;
+  onClose: () => void;
+  title: string;
+  children: ReactNode;
+}
+
+const AppModal = ({ isOpen, onClose, title, children }: AppModalProps) => {
+  return (
+    <Modal
+      isCentered
+      isOpen={isOpen}
+      onClose={onClose}
+      size={{ base: 'full', md: 'full', lg: 'xl' }}
+    >
+      <ModalOverlay />
+      <ModalContent id="app-modal" data-testid="app-modal">
+        <ModalHeader
+          id="app-modal-header"
+          data-testid="app-modal-header"
+          fontSize={{ base: '0.75rem', md: '1rem', lg: '1.125rem' }}
+        >
+          {title}
+        </ModalHeader>
+        <ModalCloseButton />
+        <ModalBody paddingBottom={{ base: '1rem', md: '1.5rem', lg: '2rem' }}>
+          {children}
+        </ModalBody>
+      </ModalContent>
+    </Modal>
+  );
+};
+
+export default AppModal;

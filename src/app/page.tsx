@@ -14,10 +14,23 @@ import TikTokIcon from '@/assets/TikTok.icon';
 import InstagramIcon from '@/assets/Instagram.icon';
 import Menu, { MenuButtonId } from '@/components/Menu';
 import { useState } from 'react';
-import ContactsModal from '@/components/ContactsModal';
+import AppModal from '@/components/AppModal';
+import AboutMatildeContent from '@/components/modals/AboutMatildeContent';
+import AboutSongContent from '@/components/modals/AboutSongContent';
+import ImagesContent from '@/components/modals/ImagesContent';
+import ContactsContent from '@/components/modals/ContactsContent';
 
 export default function Home() {
   const [selectedButton, setSelectedButton] = useState<MenuButtonId | undefined>(undefined);
+
+  const modalConfig: Record<MenuButtonId, { title: string; content: React.ReactNode }> = {
+    about_matilde: { title: 'Sobre a Matilde', content: <AboutMatildeContent /> },
+    about_song: { title: 'A canção', content: <AboutSongContent /> },
+    images: { title: 'Imagens', content: <ImagesContent /> },
+    contacts: { title: 'Contactos', content: <ContactsContent /> },
+  };
+
+  const currentModal = selectedButton ? modalConfig[selectedButton] : null;
 
   return (
     <Box
@@ -151,10 +164,13 @@ export default function Home() {
             </VStack>
           </VStack>
 
-          <ContactsModal
-            isOpen={selectedButton === 'contacts'}
+          <AppModal
+            isOpen={!!currentModal}
             onClose={() => setSelectedButton(undefined)}
-          />
+            title={currentModal?.title || ''}
+          >
+            {currentModal?.content}
+          </AppModal>
         </Flex>
 
         {/* Divider between sections */}
