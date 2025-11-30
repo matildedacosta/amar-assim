@@ -90,12 +90,13 @@ Sermos o que alivia
 E um dia criar vida
 
 Conversar e ir ao pão
-Sussurrrar no serão
+Sussurrar no serão
 Responder às picardias
 Tão bem que só nos rimos
 
 Gosto do compromisso
 E este eu faço comigo
+Só vou Amar Assim
 
 [Refrão]
 Eu sei que nem sempre
@@ -120,12 +121,12 @@ Amar Assim
 
 [Bridge]
 Amar Assim,
-Vou amar assim
+Vou Amar Assim
 Amar Assim
 Só sei
 
 Amar Assim,
-Vou amar assim
+Vou Amar Assim
 Amar Assim
 Só sei
 
