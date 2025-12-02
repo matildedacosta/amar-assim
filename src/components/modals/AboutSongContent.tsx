@@ -32,7 +32,7 @@ const AboutSongContent = () => {
         as="h4"
         fontSize={{ base: '0.875rem', md: '1rem', lg: '1.125rem' }}
         fontWeight={600}
-        color="brand.darkBrown"
+        color="brand.lightBeige"
       >
         Amar Assim
       </Heading>
@@ -47,7 +47,7 @@ const AboutSongContent = () => {
       >
         <Text
           fontSize={{ base: '0.75rem', md: '0.875rem', lg: '1rem' }}
-          color="brand.darkBrownAlpha"
+          color="brand.lightBeige"
           whiteSpace="pre-line"
           width="100%"
         >

@@ -128,7 +128,7 @@ export default function Home() {
               >
                 <IconButton
                   aria-label="Instagram"
-                  icon={<InstagramIcon size={{ base: '18px', md: '24px', lg: '28px' }} />}
+                  icon={<InstagramIcon size={{ base: '14px', md: '22px', lg: '22px' }} />}
                   variant="ghost"
                   id="instagram-button"
                   data-testid="instagram-button"
@@ -141,11 +141,12 @@ export default function Home() {
                   minH="auto"
                   height="auto"
                   width="auto"
-                  _hover={{ bg: 'transparent' }}
+                  color="brand.darkBrown"
+                  _hover={{ bg: 'transparent', color: 'brand.veryDarkBrown' }}
                 />
                 <IconButton
                   aria-label="TikTok"
-                  icon={<TikTokIcon size={{ base: '16px', md: '22px', lg: '24px' }} />}
+                  icon={<TikTokIcon size={{ base: '12px', md: '20px', lg: '20px' }} />}
                   variant="ghost"
                   id="tiktok-button"
                   data-testid="tiktok-button"
@@ -158,7 +159,8 @@ export default function Home() {
                   minH="auto"
                   height="auto"
                   width="auto"
-                  _hover={{ bg: 'transparent' }}
+                  color="brand.darkBrown"
+                  _hover={{ bg: 'transparent', color: 'brand.veryDarkBrown' }}
                 />
               </HStack>
             </VStack>

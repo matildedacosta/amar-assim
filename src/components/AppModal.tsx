@@ -35,18 +35,17 @@ const AppModal = ({ isOpen, onClose, title, children }: AppModalProps) => {
       size={{ base: 'full', md: 'full', lg: 'xl' }}
     >
       <ModalOverlay />
-      <ModalContent id="app-modal" data-testid="app-modal">
+      <ModalContent id="app-modal" data-testid="app-modal" bg="brand.darkBrown">
         <ModalHeader
           id="app-modal-header"
           data-testid="app-modal-header"
           fontSize={{ base: '0.75rem', md: '1rem', lg: '1.125rem' }}
+          color="brand.lightBeige"
         >
           {title}
         </ModalHeader>
-        <ModalCloseButton />
-        <ModalBody paddingBottom={{ base: '1rem', md: '1.5rem', lg: '2rem' }}>
-          {children}
-        </ModalBody>
+        <ModalCloseButton color="brand.lightBeige" />
+        <ModalBody paddingBottom={{ base: '1rem', md: '1.5rem', lg: '2rem' }} color="brand.lightBeige">{children}</ModalBody>
       </ModalContent>
     </Modal>
   );
