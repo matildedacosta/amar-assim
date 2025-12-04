@@ -1,36 +1,173 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Amar Assim
+
+> Official landing page for Matilde's single "Amar Assim" - O amor que fica, na dissonância e harmonia.
+
+A responsive, single-page promotional website for the music single "Amar Assim" by Matilde, featuring an integrated audio player, song lyrics, artist information, and contact details.
+
+## About
+
+"Amar Assim" is a Portuguese pop ballad about loving wholeheartedly - the fire and calm, the laughter and patience. This landing page serves as the digital home for the single, providing listeners with an immersive experience through custom design, interactive modals, and an integrated audio player.
+
+The site launches alongside the single's release on **January 6, 2025**, with a live performance premiere scheduled for **January 23, 2025** at Centro Cultural de Carnide, Lisbon at 9 PM.
+
+## Features
+
+- **Responsive Design** - Optimized for mobile, tablet, and desktop (3 breakpoints)
+- **Interactive Modal System** - Four content sections accessible via navigation menu:
+  - About the Artist
+  - Song & Lyrics with integrated audio player
+  - Image Gallery
+  - Contact Information
+- **Custom Audio Player** - HTML5 audio with custom styling, auto-pause on modal close
+- **Custom Brand Theme** - Cream and brown color palette with custom typography
+- **Social Media Integration** - Stroke-only Instagram and TikTok icons with brand colors
+- **Accessibility** - Semantic HTML, ARIA labels, keyboard navigation support
+
+## Tech Stack
+
+**Framework & Core:**
+- [Next.js 16.0.3](https://nextjs.org/) (App Router)
+- [React 19.2.0](https://react.dev/)
+- [TypeScript 5](https://www.typescriptlang.org/)
+
+**UI & Styling:**
+- [Chakra UI 2.10.9](https://chakra-ui.com/) - Component library
+- [Framer Motion 12.23.24](https://www.framer.com/motion/) - Animations
+- [React Icons 5.5.0](https://react-icons.github.io/react-icons/) - Icon library
+
+**Typography:**
+- [Google Fonts](https://fonts.google.com/) - Montserrat (body), Rufina (headings)
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
+- Node.js 20+
+- npm (comes with Node.js)
+
+### Installation
+
+1. Clone the repository:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone <repository-url>
+cd amar-assim
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Run the development server:
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-## Learn More
+### Available Scripts
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run dev      # Start development server (localhost:3000)
+npm run build    # Create production build
+npm run start    # Start production server
+npm run lint     # Run ESLint
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+amar-assim/
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx         # Root layout with font configuration
+│   │   ├── page.tsx           # Main landing page
+│   │   └── globals.css        # Global CSS reset
+│   ├── components/
+│   │   ├── modals/            # Modal content components
+│   │   │   ├── AboutMatildeContent.tsx
+│   │   │   ├── AboutSongContent.tsx
+│   │   │   ├── ImagesContent.tsx
+│   │   │   └── ContactsContent.tsx
+│   │   ├── AppModal.tsx       # Reusable modal wrapper
+│   │   ├── Menu.tsx           # Navigation menu
+│   │   └── Providers.tsx      # Chakra UI theme provider
+│   └── assets/
+│       ├── Instagram.icon.tsx # Custom Instagram icon
+│       └── TikTok.icon.tsx    # Custom TikTok icon
+├── public/
+│   ├── audio/                 # Song audio files
+│   └── matilde-amar-assim-cover-art.jpeg
+└── package.json
+```
 
-## Deploy on Vercel
+## Development
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Styling Approach
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The project uses Chakra UI with a custom theme configuration for consistent styling:
+
+- **Responsive breakpoints**: `base` (mobile), `md` (tablet), `lg` (desktop)
+- **Path aliases**: `@/*` maps to `./src/*`
+- **TypeScript**: Strict mode enabled for type safety
+
+### Customization
+
+**Brand Colors** (defined in `src/components/Providers.tsx`):
+
+```typescript
+colors: {
+  brand: {
+    darkBrown: '#403020',
+    darkBrownAlpha: '#40302075',
+    lightBeige: '#E6E2DC',
+    veryDarkBrown: '#311E0B',
+    veryDarkBrownAlpha: '#311E0B75',
+    creamBg: '#E7E3D9',
+  }
+}
+```
+
+**Typography Configuration** (in `src/app/layout.tsx`):
+- **Montserrat**: Body text and headings (weights: 400-800)
+- **Rufina**: Main title variant (weights: 400, 700)
+
+Both fonts are optimized via `next/font` for performance.
+
+## Deployment
+
+_Deployment configuration coming soon._
+
+## Browser Support
+
+This application requires modern browsers with support for:
+- ES2017+
+- HTML5 Audio
+- CSS Grid and Flexbox
+- Custom CSS properties (CSS variables)
+
+Tested on latest versions of Chrome, Firefox, Safari, and Edge.
+
+## Credits
+
+**Artist:** Matilde
+
+**Melody & Lyrics:** Matilde Costa
+
+**Music Production, Mix & Master:** Afonso Marques
+
+**Developer:** [Matilde da Costa](https://your-portfolio-link.com)
+
+**Design:** Matilde da Costa & Beatriz Costa
+
+**Cover Art:** Beatriz Costa
+
+## License
+
+© 2025 Matilde. All rights reserved.
+
+This is a private project. Unauthorized copying, distribution, or use of this code is strictly prohibited.
+
+---
+
+Built with Next.js and Chakra UI. Deployed on [platform coming soon].
