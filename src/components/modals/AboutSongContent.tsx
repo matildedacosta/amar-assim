@@ -1,4 +1,5 @@
 import { VStack, Box, Heading, Text } from '@chakra-ui/react';
+import ScrollShadowBox from '@/components/ScrollShadowBox';
 
 const AboutSongContent = () => {
   return (
@@ -38,10 +39,10 @@ const AboutSongContent = () => {
       </Heading>
 
       {/* Scrollable Lyrics Container */}
-      <Box
+      <ScrollShadowBox
         id="lyrics-container"
         data-testid="lyrics-container"
-        maxHeight={{ base: '60vh', md: '60vh', lg: '350px' }}
+        maxHeight={{ base: '70vh', md: '80vh', lg: '500px' }}
         overflowY="auto"
         width="100%"
       >
@@ -141,7 +142,7 @@ Ainda nenhum foi capaz
 Mas tenho em mim
 Tudo o que um dia darás`}
         </Text>
-      </Box>
+      </ScrollShadowBox>
     </VStack>
   );
 };

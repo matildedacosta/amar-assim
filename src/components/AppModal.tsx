@@ -32,7 +32,7 @@ const AppModal = ({ isOpen, onClose, title, children }: AppModalProps) => {
       isCentered
       isOpen={isOpen}
       onClose={onClose}
-      size={{ base: 'full', md: 'full', lg: 'xl' }}
+      size={{ base: 'full', md: 'full', lg: '3xl' }}
     >
       <ModalOverlay />
       <ModalContent id="app-modal" data-testid="app-modal" bg="brand.darkBrown">

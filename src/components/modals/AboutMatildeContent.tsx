@@ -1,25 +1,58 @@
-import { VStack, Text } from '@chakra-ui/react';
+import { Text, Image } from '@chakra-ui/react';
+import ScrollShadowBox from '@/components/ScrollShadowBox';
 
 const AboutMatildeContent = () => {
   return (
-    <VStack
+    <ScrollShadowBox
       id="about-matilde-container"
       data-testid="about-matilde-container"
-      align="start"
-      spacing={{ base: 2, md: 3, lg: 3 }}
+      maxHeight={{ base: '85vh', md: '80vh', lg: '600px' }}
+      overflowY="auto"
       fontSize={{ base: '0.75rem', md: '0.875rem', lg: '1rem' }}
     >
-      <Text>
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt
-        ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-        ullamco laboris nisi ut aliquip ex ea commodo consequat.
+      <Image
+        src="/matilde-na-lua.JPG"
+        alt="Matilde na Lua"
+        float={{ base: 'none', md: 'left' }}
+        width={{ base: '100%', md: '300px', lg: '350px' }}
+        height="auto"
+        mr={{ base: 0, md: 4 }}
+        mb={{ base: 4, md: 2 }}
+        rounded="md"
+        id="about-matilde-image"
+        data-testid="about-matilde-image"
+      />
+      <Text mb={3}>
+        Matilde é <span style={{ fontWeight: 'bold' }}>cantora e compositora portuguesa</span>,
+        nascida em Moçambique e criada em Setúbal. Desde cedo encontrou na{' '}
+        <span style={{ fontWeight: 'bold' }}>música uma forma de expressão</span> - primeiro a
+        cantar e a inventar melodias, mais tarde a escrever canções, uma paixão que descobriu aos 15
+        anos e mais tarde perseguiu com tudo quando decidiu ir estudar música para Londres.
       </Text>
-      <Text>
-        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
-        nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
-        deserunt mollit anim id est laborum.
+      <Text mb={3}>
+        Já de volta a Portugal, hoje o seu trabalho vive no território do pop emocional, onde a
+        letra assume sempre o protagonismo. Para Matilde, escrever é um ato visceral:{' '}
+        <span style={{ fontWeight: 'bold' }}>traduz emoções para canções</span>, guiada tanto pela
+        técnica que foi desenvolvendo ao longo dos últimos anos como pelo seu gut feeling,{' '}
+        <span style={{ fontWeight: 'bold' }}>
+          essa certeza íntima de quando uma canção encontrou a sua forma final
+        </span>
+        . As suas <span style={{ fontWeight: 'bold' }}>referências</span> - Jorge Palma, Lizzy
+        McAlpine, Taylor Swift, Carolina Deslandes ou NF - refletem-se sobretudo na{' '}
+        <span style={{ fontWeight: 'bold' }}>
+          autenticidade e força narrativa que imprime às suas histórias
+        </span>
+        .
       </Text>
-    </VStack>
+      <Text mb={0}>
+        Depois de lançamentos esporádicos,{' '}
+        <span style={{ fontWeight: 'bold' }}>
+          Matilde prepara agora um novo ciclo artístico que marca uma nova fase da sua carreira,
+          mais consistente, intencional e alinhada com a identidade que tem vindo a construir
+        </span>
+        .
+      </Text>
+    </ScrollShadowBox>
   );
 };
 
