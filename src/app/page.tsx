@@ -12,22 +12,30 @@ import {
 } from '@chakra-ui/react';
 import TikTokIcon from '@/assets/TikTok.icon';
 import InstagramIcon from '@/assets/Instagram.icon';
-import Menu, { MenuButtonId } from '@/components/Menu';
+import Menu from '@/components/Menu';
+import { MENU_ITEMS, MenuButtonId } from '@/config/menuConfig';
 import { useState } from 'react';
 import AppModal from '@/components/AppModal';
 import AboutMatildeContent from '@/components/modals/AboutMatildeContent';
 import AboutSongContent from '@/components/modals/AboutSongContent';
 import ImagesContent from '@/components/modals/ImagesContent';
 import ContactsContent from '@/components/modals/ContactsContent';
+import CreditsContent from '@/components/modals/CreditsContent';
 
 export default function Home() {
   const [selectedButton, setSelectedButton] = useState<MenuButtonId | undefined>(undefined);
 
+  const getModalTitle = (id: MenuButtonId): string => {
+    const item = MENU_ITEMS.find((item) => item.id === id);
+    return item?.label || '';
+  };
+
   const modalConfig: Record<MenuButtonId, { title: string; content: React.ReactNode }> = {
-    about_matilde: { title: 'Sobre a Matilde', content: <AboutMatildeContent /> },
-    about_song: { title: 'A canção', content: <AboutSongContent /> },
-    images: { title: 'Imagens', content: <ImagesContent /> },
-    contacts: { title: 'Contactos', content: <ContactsContent /> },
+    about_matilde: { title: getModalTitle('about_matilde'), content: <AboutMatildeContent /> },
+    about_song: { title: getModalTitle('about_song'), content: <AboutSongContent /> },
+    credits: { title: getModalTitle('credits'), content: <CreditsContent /> },
+    images: { title: getModalTitle('images'), content: <ImagesContent /> },
+    contacts: { title: getModalTitle('contacts'), content: <ContactsContent /> },
   };
 
   const currentModal = selectedButton ? modalConfig[selectedButton] : null;

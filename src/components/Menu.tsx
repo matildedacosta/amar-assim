@@ -1,11 +1,5 @@
 import { Button, SimpleGrid } from '@chakra-ui/react';
-
-export type MenuButtonId = 'about_matilde' | 'about_song' | 'images' | 'contacts';
-
-interface MenuButton {
-  id: MenuButtonId;
-  label: string;
-}
+import { MENU_ITEMS, MenuButtonId } from '@/config/menuConfig';
 
 interface MenuProps {
   selectedButton?: MenuButtonId;
@@ -13,12 +7,6 @@ interface MenuProps {
 }
 
 const Menu = ({ selectedButton, setSelectedButton }: MenuProps) => {
-  const buttons: MenuButton[] = [
-    { id: 'about_matilde', label: 'Sobre a Matilde' },
-    { id: 'about_song', label: 'A canção' },
-    { id: 'images', label: 'Imagens' },
-    { id: 'contacts', label: 'Contactos' },
-  ];
 
   return (
     <SimpleGrid
@@ -28,7 +16,7 @@ const Menu = ({ selectedButton, setSelectedButton }: MenuProps) => {
       spacing={2}
       width="100%"
     >
-      {buttons.map((button) => {
+      {MENU_ITEMS.map((button) => {
         return (
           <Button
             key={button.id}
