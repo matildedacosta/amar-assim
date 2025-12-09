@@ -217,7 +217,7 @@ export default function Home() {
             escrita, a Matilde tem desenvolvido a sua voz enquanto compositora: escreve com o
             coração na mão, uma tradutora de emoções para canções. Hoje, está pronta para criar o
             seu próprio espaço no mundo da música, onde cada palavra conta e cada nota tem intenção.
-            “Amar Assim” chega às plataformas digitais no dia 6 de janeiro e será apresentado ao
+            “Amar Assim” chega às plataformas digitais no dia 9 de janeiro e será apresentado ao
             vivo no concerto de estreia em Lisboa dia 23 de Janeiro no Centro Cultural de Carnide,
             pelas 21h.
           </Text>
