@@ -99,7 +99,7 @@ export default function Home() {
             >
               <Heading
                 as="h1"
-                variant="rufina"
+                variant="benguiat"
                 id="main-title"
                 data-testid="main-title"
                 fontSize={{ base: '1.5rem', md: '2.25rem', lg: '2.875rem' }}
@@ -109,11 +109,13 @@ export default function Home() {
               </Heading>
               <Heading
                 as="h2"
+                variant="franklinGothic"
                 id="subtitle"
                 data-testid="subtitle"
                 fontSize={{ base: '0.875rem', md: '0.875rem', lg: '1.125rem' }}
                 fontWeight="normal"
                 color="brand.darkBrownAlpha"
+                textTransform="uppercase"
               >
                 O amor que fica, na dissonância e harmonia.
               </Heading>

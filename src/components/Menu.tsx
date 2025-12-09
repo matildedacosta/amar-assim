@@ -7,7 +7,6 @@ interface MenuProps {
 }
 
 const Menu = ({ selectedButton, setSelectedButton }: MenuProps) => {
-
   return (
     <SimpleGrid
       id="nav-bar-section"
@@ -25,6 +24,7 @@ const Menu = ({ selectedButton, setSelectedButton }: MenuProps) => {
             onClick={() => setSelectedButton(button.id)}
             color="brand.lightBeige"
             borderRadius="0.5rem"
+            fontWeight={600}
             padding={{ base: '0.25rem 0.5rem', md: '0.5rem 0.75rem', lg: '0.75rem 1rem' }}
             backgroundColor="brand.veryDarkBrownAlpha"
             _hover={{ backgroundColor: 'brand.veryDarkBrown' }}

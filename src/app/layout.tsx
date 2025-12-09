@@ -1,13 +1,21 @@
 import type { Metadata } from 'next';
-import { Rufina, Montserrat } from 'next/font/google';
+import { Montserrat } from 'next/font/google';
+import localFont from 'next/font/local';
 import './globals.css';
 import { Providers } from '@/components/Providers';
 
-const rufina = Rufina({
-  weight: ['400', '700'],
-  subsets: ['latin'],
-  variable: '--font-rufina',
+const benguiat = localFont({
+  src: './fonts/benguiat/ITC Benguiat Condensed Bold.otf',
+  variable: '--font-benguiat',
   display: 'swap',
+  weight: '700',
+});
+
+const franklinGothic = localFont({
+  src: './fonts/franklin/ITC Franklin Gothic LT Book Regular.otf',
+  variable: '--font-franklin-gothic',
+  display: 'swap',
+  weight: '400',
 });
 
 const montserrat = Montserrat({
@@ -28,7 +36,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${montserrat.variable} ${rufina.variable}`}>
+    <html lang="en" className={`${montserrat.variable} ${benguiat.variable} ${franklinGothic.variable}`}>
       <body>
         <Providers>{children}</Providers>
       </body>

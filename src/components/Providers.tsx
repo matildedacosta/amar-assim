@@ -19,8 +19,13 @@ const theme = extendTheme({
   components: {
     Heading: {
       variants: {
-        rufina: {
-          fontFamily: `var(--font-rufina), serif`,
+        benguiat: {
+          fontFamily: `var(--font-benguiat), serif`,
+          fontWeight: '700',
+        },
+        franklinGothic: {
+          fontFamily: `var(--font-franklin-gothic), sans-serif`,
+          fontWeight: '400',
         },
       },
     },
