@@ -53,9 +53,7 @@ const ImagesContent = () => {
               </Box>
             </SimpleGrid>
 
-            <Text color="brand.lightBeige">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-            </Text>
+            <Text color="brand.lightBeige">Um lugar de paz, de vulnerabilidade e de harmonia.</Text>
           </VStack>
 
           {/* Second image pair + text block */}
@@ -90,7 +88,8 @@ const ImagesContent = () => {
             </SimpleGrid>
 
             <Text color="brand.lightBeige">
-              Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.
+              {' '}
+              Amar é um compromisso, não só com os outros mas também connosco.
             </Text>
           </VStack>
         </VStack>
