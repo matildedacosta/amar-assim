@@ -38,11 +38,21 @@ const ScrollShadowBox = ({ children, sx, ...props }: ScrollShadowBoxProps) => {
   return (
     <Box
       ref={containerRef}
+      position="relative"
       {...props}
-      sx={{
-        ...sx,
-        ...(isScrollable && {
-          background: `
+      sx={sx}
+    >
+      {children}
+      {isScrollable && (
+        <Box
+          position="absolute"
+          bottom={0}
+          left={0}
+          right={0}
+          height="60px"
+          pointerEvents="none"
+          zIndex={10}
+          background={`
             linear-gradient(
               transparent,
               var(--chakra-colors-brand-darkBrown) 90%
@@ -53,14 +63,11 @@ const ScrollShadowBox = ({ children, sx, ...props }: ScrollShadowBoxProps) => {
                var(--chakra-colors-brand-lightBeige),
               transparent
             ) center bottom
-          `,
-          backgroundRepeat: 'no-repeat',
-          backgroundSize: '100% 40px, 100% 14px',
-          backgroundAttachment: 'local, scroll',
-        }),
-      }}
-    >
-      {children}
+          `}
+          backgroundRepeat="no-repeat"
+          backgroundSize="100% 40px, 100% 14px"
+        />
+      )}
     </Box>
   );
 };

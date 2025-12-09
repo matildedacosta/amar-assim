@@ -7,7 +7,11 @@ const ImagesContent = () => {
   return (
     <Box position="relative" height="100%">
       <ScrollShadowBox
-        maxHeight={{ base: "calc(100vh - 180px)", md: "calc(100vh - 180px)", lg: "calc(85vh - 120px)" }}
+        maxHeight={{
+          base: 'calc(100vh - 180px)',
+          md: 'calc(100vh - 180px)',
+          lg: 'calc(85vh - 120px)',
+        }}
         overflowY="auto"
       >
         <VStack
@@ -22,7 +26,7 @@ const ImagesContent = () => {
           <SimpleGrid columns={2} spacing={{ base: 2, md: 3 }} width="100%">
             <Box position="relative" width="100%" height="auto">
               <Image
-                src="/matilde-amar-assim-bucolico.JPG"
+                src="/matilde-amar-assim-bucolico.jpg"
                 alt="Amar Assim - Bucólico"
                 width={800}
                 height={600}
@@ -35,7 +39,7 @@ const ImagesContent = () => {
             </Box>
             <Box position="relative" width="100%" height="auto">
               <Image
-                src="/matilde-amar-assim-paz.JPG"
+                src="/matilde-amar-assim-paz.jpg"
                 alt="Amar Assim - Paz"
                 width={800}
                 height={600}
@@ -99,11 +103,7 @@ const ImagesContent = () => {
         py={3}
         px={4}
       >
-        <Text
-          color="brand.lightBeige"
-          fontSize="0.75rem"
-          textAlign="center"
-        >
+        <Text color="brand.lightBeige" fontSize="0.75rem" textAlign="center">
           Photography by Beatriz Costa
         </Text>
       </Box>
