@@ -22,14 +22,14 @@ const AboutMatildeContent = () => {
         id="about-matilde-image"
         data-testid="about-matilde-image"
       />
-      <Text mb={3}>
+      <Text mb={3} color="brand.lightBeige">
         Matilde é <span style={{ fontWeight: 'bold' }}>cantora e compositora portuguesa</span>,
         nascida em Moçambique e criada em Setúbal. Desde cedo encontrou na{' '}
         <span style={{ fontWeight: 'bold' }}>música uma forma de expressão</span> - primeiro a
         cantar e a inventar melodias, mais tarde a escrever canções, uma paixão que descobriu aos 15
         anos e mais tarde perseguiu com tudo quando decidiu ir estudar música para Londres.
       </Text>
-      <Text mb={3}>
+      <Text mb={3} color="brand.lightBeige">
         Já de volta a Portugal, hoje o seu trabalho vive no território do pop emocional, onde a
         letra assume sempre o protagonismo. Para Matilde, escrever é um ato visceral:{' '}
         <span style={{ fontWeight: 'bold' }}>traduz emoções para canções</span>, guiada tanto pela
@@ -44,7 +44,7 @@ const AboutMatildeContent = () => {
         </span>
         .
       </Text>
-      <Text mb={0}>
+      <Text mb={0} color="brand.lightBeige">
         Depois de lançamentos esporádicos,{' '}
         <span style={{ fontWeight: 'bold' }}>
           Matilde prepara agora um novo ciclo artístico que marca uma nova fase da sua carreira,

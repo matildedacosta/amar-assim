@@ -50,7 +50,7 @@ const ScrollShadowBox = ({ children, sx, ...props }: ScrollShadowBoxProps) => {
 
             radial-gradient(
               farthest-side at 50% 100%,
-              #FFFFFF50,
+               var(--chakra-colors-brand-lightBeige),
               transparent
             ) center bottom
           `,

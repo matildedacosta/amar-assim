@@ -10,12 +10,12 @@ const ContactsContent = () => {
       fontSize={{ base: '0.75rem', md: '0.875rem', lg: '1rem' }}
     >
       <HStack spacing={2} id="email-contact" data-testid="email-contact">
-        <Text fontWeight={600}>email:</Text>
-        <Text>matilde.artistmanagement@gmail.com</Text>
+        <Text fontWeight={600} color="brand.lightBeige">email:</Text>
+        <Text color="brand.lightBeige">matilde.artistmanagement@gmail.com</Text>
       </HStack>
       <HStack spacing={2} id="phone-contact" data-testid="phone-contact">
-        <Text fontWeight={600}>telemóvel:</Text>
-        <Text>+351 913 598 013</Text>
+        <Text fontWeight={600} color="brand.lightBeige">telemóvel:</Text>
+        <Text color="brand.lightBeige">+351 913 598 013</Text>
       </HStack>
     </VStack>
   );
