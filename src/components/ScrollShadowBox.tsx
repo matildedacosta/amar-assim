@@ -45,10 +45,10 @@ const ScrollShadowBox = ({ children, sx, ...props }: ScrollShadowBoxProps) => {
       {children}
       {isScrollable && (
         <Box
-          position="absolute"
+          position="sticky"
           bottom={0}
-          left={0}
-          right={0}
+          alignSelf="flex-end"
+          width="100%"
           height="60px"
           pointerEvents="none"
           zIndex={10}

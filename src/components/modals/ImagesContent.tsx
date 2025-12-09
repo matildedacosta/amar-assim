@@ -22,73 +22,77 @@ const ImagesContent = () => {
           fontSize={{ base: '0.75rem', md: '0.875rem', lg: '1rem' }}
           pb={4}
         >
-          {/* First image pair */}
-          <SimpleGrid columns={2} spacing={{ base: 2, md: 3 }} width="100%">
-            <Box position="relative" width="100%" height="auto">
-              <Image
-                src="/matilde-amar-assim-bucolico.jpg"
-                alt="Amar Assim - Bucólico"
-                width={800}
-                height={600}
-                style={{
-                  width: '100%',
-                  height: 'auto',
-                  borderRadius: '6px',
-                }}
-              />
-            </Box>
-            <Box position="relative" width="100%" height="auto">
-              <Image
-                src="/matilde-amar-assim-paz.jpg"
-                alt="Amar Assim - Paz"
-                width={800}
-                height={600}
-                style={{
-                  width: '100%',
-                  height: 'auto',
-                  borderRadius: '6px',
-                }}
-              />
-            </Box>
-          </SimpleGrid>
+          {/* First image pair + text block */}
+          <VStack spacing={{ base: 2, md: 3 }} width="100%" align="start">
+            <SimpleGrid columns={2} spacing={{ base: 2, md: 3 }} width="100%">
+              <Box position="relative" width="100%" height="auto">
+                <Image
+                  src="/matilde-amar-assim-bucolico.jpg"
+                  alt="Amar Assim - Bucólico"
+                  width={800}
+                  height={600}
+                  style={{
+                    width: '100%',
+                    height: 'auto',
+                    borderRadius: '6px',
+                  }}
+                />
+              </Box>
+              <Box position="relative" width="100%" height="auto">
+                <Image
+                  src="/matilde-amar-assim-paz.jpg"
+                  alt="Amar Assim - Paz"
+                  width={800}
+                  height={600}
+                  style={{
+                    width: '100%',
+                    height: 'auto',
+                    borderRadius: '6px',
+                  }}
+                />
+              </Box>
+            </SimpleGrid>
 
-          <Text color="brand.lightBeige">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-          </Text>
+            <Text color="brand.lightBeige">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </Text>
+          </VStack>
 
-          {/* Second image pair */}
-          <SimpleGrid columns={2} spacing={{ base: 2, md: 3 }} width="100%">
-            <Box position="relative" width="100%" height="auto">
-              <Image
-                src="/matilde-amar-assim-vinho.JPG"
-                alt="Amar Assim - Vinho"
-                width={800}
-                height={600}
-                style={{
-                  width: '100%',
-                  height: 'auto',
-                  borderRadius: '6px',
-                }}
-              />
-            </Box>
-            <Box position="relative" width="100%" height="auto">
-              <Image
-                src="/matilde-amar-assim-espelho.JPG"
-                alt="Amar Assim - Espelho"
-                width={800}
-                height={600}
-                style={{
-                  width: '100%',
-                  height: 'auto',
-                  borderRadius: '6px',
-                }}
-              />
-            </Box>
-          </SimpleGrid>
+          {/* Second image pair + text block */}
+          <VStack spacing={{ base: 2, md: 3 }} width="100%" align="start">
+            <SimpleGrid columns={2} spacing={{ base: 2, md: 3 }} width="100%">
+              <Box position="relative" width="100%" height="auto">
+                <Image
+                  src="/matilde-amar-assim-vinho.JPG"
+                  alt="Amar Assim - Vinho"
+                  width={800}
+                  height={600}
+                  style={{
+                    width: '100%',
+                    height: 'auto',
+                    borderRadius: '6px',
+                  }}
+                />
+              </Box>
+              <Box position="relative" width="100%" height="auto">
+                <Image
+                  src="/matilde-amar-assim-espelho.JPG"
+                  alt="Amar Assim - Espelho"
+                  width={800}
+                  height={600}
+                  style={{
+                    width: '100%',
+                    height: 'auto',
+                    borderRadius: '6px',
+                  }}
+                />
+              </Box>
+            </SimpleGrid>
 
-          <Text color="brand.lightBeige">
-            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.
-          </Text>
+            <Text color="brand.lightBeige">
+              Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.
+            </Text>
+          </VStack>
         </VStack>
       </ScrollShadowBox>
 
