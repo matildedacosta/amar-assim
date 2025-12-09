@@ -218,16 +218,36 @@ export default function Home() {
             color="brand.darkBrownAlpha"
             fontSize={{ base: '0.875rem', md: '1rem', lg: '1.125rem' }}
           >
-            Depois do single “Fim do Mundo”, Matilde abre um novo capítulo da sua jornada musical
-            com “Amar Assim”, uma balada pop em português que fala sobre amar de forma inteira -
-            fogo e calma, risos e paciência. Com uma sonoridade delicada e emocional, “Amar Assim”
-            transporta-nos para um lugar de paz, de vulnerabilidade e de harmonia. É uma canção
-            sobre não baixar os nossos padrões no amor, porque amar é um compromisso, não só com os
-            outros mas também connosco. Ao longo dos últimos anos, entre colaborações e muita
-            escrita, a Matilde tem desenvolvido a sua voz enquanto compositora: escreve com o
-            coração na mão, uma tradutora de emoções para canções. Hoje, está pronta para criar o
-            seu próprio espaço no mundo da música, onde cada palavra conta e cada nota tem intenção.
-            “Amar Assim” chega às plataformas digitais no dia 9 de janeiro e será apresentado ao
+            Depois do single "Fim do Mundo", Matilde abre um{' '}
+            <Text as="span" variant="semibold">
+              novo capítulo da sua jornada musical
+            </Text>{' '}
+            com "Amar Assim", uma{' '}
+            <Text as="span" variant="semibold">
+              balada pop em português
+            </Text>{' '}
+            que fala sobre amar de forma inteira - fogo e calma, risos e paciência. Com uma
+            sonoridade delicada e emocional,{' '}
+            <Text as="span" variant="semibold">
+              "Amar Assim" transporta-nos para um lugar de paz, de vulnerabilidade e de harmonia
+            </Text>
+            . É uma canção sobre não baixar os nossos padrões no amor, porque amar é um compromisso,
+            não só com os outros mas também connosco. Ao longo dos últimos anos, entre colaborações
+            e muita escrita, a Matilde tem desenvolvido a sua voz enquanto compositora: escreve com
+            o coração na mão, uma{' '}
+            <Text as="span" variant="semibold">
+              tradutora de emoções para canções
+            </Text>
+            . Hoje, está pronta para criar o seu próprio espaço no mundo da música, onde cada
+            palavra conta e cada nota tem intenção.
+          </Text>
+          <Text
+            color="brand.darkBrownAlpha"
+            fontSize={{ base: '0.875rem', md: '1rem', lg: '1.125rem' }}
+            mt={1}
+            variant="semibold"
+          >
+            "Amar Assim" chega às plataformas digitais no dia 9 de janeiro e será apresentado ao
             vivo no concerto de estreia em Lisboa dia 23 de Janeiro no Centro Cultural de Carnide,
             pelas 21h.
           </Text>

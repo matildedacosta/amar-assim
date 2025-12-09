@@ -29,6 +29,13 @@ const theme = extendTheme({
         },
       },
     },
+    Text: {
+      variants: {
+        semibold: {
+          fontWeight: 600,
+        },
+      },
+    },
   },
   styles: {
     global: {

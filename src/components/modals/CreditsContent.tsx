@@ -25,10 +25,12 @@ const CreditsContent = () => {
     >
       {credits.map((credit) => (
         <Flex key={credit.id} id={credit.id} data-testid={credit.id} gap={2}>
-          <Text id={`${credit.id}-role`} fontWeight={600} color="brand.lightBeige">
+          <Text id={`${credit.id}-role`} variant="semibold" color="brand.lightBeige">
             {credit.role}
           </Text>
-          <Text id={`${credit.id}-name`} color="brand.lightBeige">{credit.name}</Text>
+          <Text id={`${credit.id}-name`} color="brand.lightBeige">
+            {credit.name}
+          </Text>
         </Flex>
       ))}
     </VStack>
