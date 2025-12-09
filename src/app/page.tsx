@@ -143,7 +143,7 @@ export default function Home() {
                   id="instagram-button"
                   data-testid="instagram-button"
                   as="a"
-                  href="https://instagram.com"
+                  href="https://instagram.com/matildenalua"
                   target="_blank"
                   rel="noopener noreferrer"
                   padding={0}
@@ -161,7 +161,7 @@ export default function Home() {
                   id="tiktok-button"
                   data-testid="tiktok-button"
                   as="a"
-                  href="https://tiktok.com"
+                  href="https://tiktok.com/@matildenalua"
                   target="_blank"
                   rel="noopener noreferrer"
                   padding={0}
