@@ -4,8 +4,15 @@ import DownloadableImage from '../DownloadableImage';
 
 const ImagesContent = () => {
   return (
-    <Box display="grid" gridTemplateRows="1fr auto" width="100%" height="100%" gap={0}>
-      <ScrollShadowBox overflowY="auto" height={{ base: '80vh', lg: '50vh' }}>
+    <Box
+      display="grid"
+      gridTemplateRows="1fr auto"
+      width="100%"
+      height="100%"
+      maxHeight="100vh"
+      gap={0}
+    >
+      <ScrollShadowBox overflowY="auto" height={{ base: '70vh', lg: '50vh' }}>
         <VStack
           id="images-container"
           data-testid="images-container"
