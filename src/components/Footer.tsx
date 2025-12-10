@@ -35,8 +35,7 @@ const Footer = () => {
             color="brand.darkBrown"
             textAlign={{ base: 'center', md: 'left' }}
           >
-            © 2026 Matilde Costa. Todos os direitos reservados. Fotografia por
-            Stories by Beatriz
+            © 2025 Matilde Costa. Todos os direitos reservados. Fotografia por Stories by Beatriz
           </Text>
           <Link
             fontSize={{ base: '0.625rem', md: '0.75rem' }}
@@ -51,11 +50,7 @@ const Footer = () => {
         </HStack>
       </Box>
 
-      <AppModal
-        isOpen={isTermsOpen}
-        onClose={() => setIsTermsOpen(false)}
-        title="Termos de Uso"
-      >
+      <AppModal isOpen={isTermsOpen} onClose={() => setIsTermsOpen(false)} title="Termos de Uso">
         <TermsContent />
       </AppModal>
     </>

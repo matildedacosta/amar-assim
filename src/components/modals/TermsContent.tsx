@@ -54,7 +54,7 @@ const TermsContent = () => {
             Direitos de Autor
           </Text>
           <Text fontSize={{ base: '0.875rem', md: '1rem', lg: '1.125rem' }} lineHeight="1.6">
-            © 2026 Matilde Costa. Todos os direitos reservados.
+            © 2025 Matilde Costa. Todos os direitos reservados.
           </Text>
           <Text
             fontSize={{ base: '0.875rem', md: '1rem', lg: '1.125rem' }}

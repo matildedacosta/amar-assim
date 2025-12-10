@@ -100,7 +100,7 @@ export default function Home() {
                 variant="benguiat"
                 id="main-title"
                 data-testid="main-title"
-                fontSize={{ base: '2rem', md: '2.25rem', lg: '2.875rem' }}
+                fontSize={{ base: '2rem', md: '3rem', lg: '3.5rem' }}
                 fontWeight={800}
               >
                 Amar Assim
@@ -110,7 +110,7 @@ export default function Home() {
                 variant="franklinGothic"
                 id="subtitle"
                 data-testid="subtitle"
-                fontSize={{ base: '1rem', md: '0.875rem', lg: '1.125rem' }}
+                fontSize={{ base: '0.875rem', md: '1.25rem', lg: '1.125rem' }}
                 fontWeight="normal"
                 color="brand.darkBrownAlpha"
                 textTransform="uppercase"
@@ -205,7 +205,7 @@ export default function Home() {
             as="h3"
             id="description-title"
             data-testid="description-title"
-            fontSize={{ base: '0.875rem', md: '1.125rem', lg: '1.5rem' }}
+            fontSize={{ base: '0.875rem', md: '1.25rem', lg: '1.25rem' }}
             fontWeight={600}
             color="brand.darkBrown"
           >
@@ -215,7 +215,7 @@ export default function Home() {
             id="description-text"
             data-testid="description-text"
             color="brand.darkBrownAlpha"
-            fontSize={{ base: '0.75rem', md: '1rem', lg: '1.125rem' }}
+            fontSize={{ base: '0.75rem', md: '1rem', lg: '1rem' }}
           >
             Depois do single &quot;Fim do Mundo&quot;, Matilde abre um{' '}
             <Text as="span" variant="semibold">
@@ -243,7 +243,7 @@ export default function Home() {
           </Text>
           <Text
             color="brand.darkBrownAlpha"
-            fontSize={{ base: '0.8rem', md: '1rem', lg: '1.125rem' }}
+            fontSize={{ base: '0.75rem', md: '1rem', lg: '1rem' }}
             mt={1}
             variant="semibold"
           >

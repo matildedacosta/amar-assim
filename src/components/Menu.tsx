@@ -24,12 +24,12 @@ const Menu = ({ setSelectedButton }: MenuProps) => {
             color="brand.lightBeige"
             borderRadius="0.5rem"
             fontWeight={600}
-            padding={{ base: '0.25rem 0.5rem', md: '0.5rem 0.75rem', lg: '0.75rem 1rem' }}
+            padding={{ base: '0.25rem 0.5rem', md: '0.5rem 0.75rem', lg: '0.5rem 1rem' }}
             backgroundColor="brand.veryDarkBrownAlpha"
             _hover={{ backgroundColor: 'brand.veryDarkBrown' }}
             width="100%"
-            height={{ base: '1.75rem', md: '2.5rem', lg: '3.5rem' }}
-            fontSize={{ base: '0.875rem', md: '1rem', lg: '1.125rem' }}
+            height={{ base: '1.75rem', md: '2.5rem', lg: '3rem' }}
+            fontSize={{ base: '0.875rem', md: '1rem', lg: '1rem' }}
           >
             {button.label}
           </Button>
