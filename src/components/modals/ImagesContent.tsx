@@ -4,15 +4,8 @@ import DownloadableImage from '../DownloadableImage';
 
 const ImagesContent = () => {
   return (
-    <Box position="relative" height="100%">
-      <ScrollShadowBox
-        maxHeight={{
-          base: 'calc(100vh - 180px)',
-          md: 'calc(100vh - 180px)',
-          lg: 'calc(85vh - 120px)',
-        }}
-        overflowY="auto"
-      >
+    <Box display="grid" gridTemplateRows="1fr auto" width="100%" height="100%" gap={0}>
+      <ScrollShadowBox overflowY="auto" height={{ base: '80vh', lg: '50vh' }}>
         <VStack
           id="images-container"
           data-testid="images-container"
@@ -69,15 +62,11 @@ const ImagesContent = () => {
           </VStack>
         </VStack>
       </ScrollShadowBox>
-
-      {/* Sticky credits footer */}
+      {/* Credits footer */}
       <Box
-        position="sticky"
-        bottom={0}
         backgroundColor="brand.darkBrown"
         borderTop="1px solid"
         borderColor="brand.lightBeige"
-        opacity={0.95}
         py={3}
         px={4}
       >

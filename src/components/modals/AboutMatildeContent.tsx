@@ -7,7 +7,7 @@ const AboutMatildeContent = () => {
     <ScrollShadowBox
       id="about-matilde-container"
       data-testid="about-matilde-container"
-      maxHeight={{ base: '85vh', md: '80vh', lg: '600px' }}
+      height="100%"
       overflowY="auto"
       fontSize={{ base: '0.75rem', md: '0.875rem', lg: '1rem' }}
     >

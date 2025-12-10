@@ -35,7 +35,12 @@ const AppModal = ({ isOpen, onClose, title, children }: AppModalProps) => {
       size={{ base: 'full', md: 'full', lg: '3xl' }}
     >
       <ModalOverlay />
-      <ModalContent id="app-modal" data-testid="app-modal" bg="brand.darkBrown">
+      <ModalContent
+        id="app-modal"
+        data-testid="app-modal"
+        bg="brand.darkBrown"
+        maxH={{ base: '100vh', lg: '85vh' }}
+      >
         <ModalHeader
           id="app-modal-header"
           data-testid="app-modal-header"
@@ -45,7 +50,16 @@ const AppModal = ({ isOpen, onClose, title, children }: AppModalProps) => {
           {title}
         </ModalHeader>
         <ModalCloseButton color="brand.lightBeige" />
-        <ModalBody paddingBottom={{ base: '1rem', md: '1.5rem', lg: '2rem' }} color="brand.lightBeige">{children}</ModalBody>
+        <ModalBody
+          display="flex"
+          flexDirection="column"
+          paddingBottom={{ base: '1rem', md: '1.5rem', lg: '2rem' }}
+          color="brand.lightBeige"
+          overflow="hidden"
+          minHeight="0"
+        >
+          {children}
+        </ModalBody>
       </ModalContent>
     </Modal>
   );

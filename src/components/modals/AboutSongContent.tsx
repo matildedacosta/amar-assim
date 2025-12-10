@@ -1,14 +1,16 @@
-import { VStack, Box, Heading, Text } from '@chakra-ui/react';
+import { Box, Heading, Text } from '@chakra-ui/react';
 import ScrollShadowBox from '@/components/ScrollShadowBox';
 
 const AboutSongContent = () => {
   return (
-    <VStack
+    <Box
       id="about-song-container"
       data-testid="about-song-container"
-      align="stretch"
-      spacing={{ base: 3, md: 4, lg: 4 }}
+      display="grid"
+      gridTemplateRows="auto auto 1fr"
+      gap={{ base: 3, md: 4, lg: 4 }}
       width="100%"
+      height="100%"
     >
       {/* Audio Player */}
       <Box
@@ -42,9 +44,9 @@ const AboutSongContent = () => {
       <ScrollShadowBox
         id="lyrics-container"
         data-testid="lyrics-container"
-        maxHeight={{ base: '70vh', md: '80vh', lg: '500px' }}
         overflowY="auto"
         width="100%"
+        height={{ base: '70vh', lg: '50vh' }}
       >
         <Text
           fontSize={{ base: '0.75rem', md: '0.875rem', lg: '1rem' }}
@@ -143,7 +145,7 @@ Mas tenho em mim
 Tudo o que um dia darás`}
         </Text>
       </ScrollShadowBox>
-    </VStack>
+    </Box>
   );
 };
 
