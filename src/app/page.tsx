@@ -203,7 +203,7 @@ export default function Home() {
             as="h3"
             id="description-title"
             data-testid="description-title"
-            fontSize={{ base: '1rem', md: '1.125rem', lg: '1.5rem' }}
+            fontSize={{ base: '0.875rem', md: '1.125rem', lg: '1.5rem' }}
             fontWeight={600}
             color="brand.darkBrown"
           >
@@ -213,7 +213,7 @@ export default function Home() {
             id="description-text"
             data-testid="description-text"
             color="brand.darkBrownAlpha"
-            fontSize={{ base: '0.8rem', md: '1rem', lg: '1.125rem' }}
+            fontSize={{ base: '0.75rem', md: '1rem', lg: '1.125rem' }}
           >
             Depois do single &quot;Fim do Mundo&quot;, Matilde abre um{' '}
             <Text as="span" variant="semibold">
