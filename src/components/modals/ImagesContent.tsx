@@ -12,7 +12,7 @@ const ImagesContent = () => {
       maxHeight="100vh"
       gap={0}
     >
-      <ScrollShadowBox overflowY="auto" height={{ base: '70vh', lg: '50vh' }}>
+      <ScrollShadowBox overflowY="auto" height={{ base: '70vh', lg: '60vh' }}>
         <VStack
           id="images-container"
           data-testid="images-container"
