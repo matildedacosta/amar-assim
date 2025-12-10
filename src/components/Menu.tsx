@@ -2,11 +2,10 @@ import { Button, SimpleGrid } from '@chakra-ui/react';
 import { MENU_ITEMS, MenuButtonId } from '@/config/menuConfig';
 
 interface MenuProps {
-  selectedButton?: MenuButtonId;
-  setSelectedButton?: any;
+  setSelectedButton: (id: MenuButtonId | undefined) => void;
 }
 
-const Menu = ({ selectedButton, setSelectedButton }: MenuProps) => {
+const Menu = ({ setSelectedButton }: MenuProps) => {
   return (
     <SimpleGrid
       id="nav-bar-section"

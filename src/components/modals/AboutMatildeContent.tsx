@@ -1,4 +1,5 @@
-import { Text, Image } from '@chakra-ui/react';
+import { Text, Box } from '@chakra-ui/react';
+import Image from 'next/image';
 import ScrollShadowBox from '@/components/ScrollShadowBox';
 
 const AboutMatildeContent = () => {
@@ -10,18 +11,26 @@ const AboutMatildeContent = () => {
       overflowY="auto"
       fontSize={{ base: '0.75rem', md: '0.875rem', lg: '1rem' }}
     >
-      <Image
-        src="/matilde-na-lua.JPG"
-        alt="Matilde na Lua"
+      <Box
         float={{ base: 'none', md: 'left' }}
         width={{ base: '100%', md: '300px', lg: '350px' }}
-        height="auto"
+        height={{ base: '250px', md: '300px', lg: '350px' }}
+        position="relative"
         mr={{ base: 0, md: 4 }}
         mb={{ base: 4, md: 2 }}
-        rounded="md"
+        borderRadius="md"
+        overflow="hidden"
         id="about-matilde-image"
         data-testid="about-matilde-image"
-      />
+      >
+        <Image
+          src="/matilde-na-lua-optimized.jpg"
+          alt="Matilde na Lua"
+          fill
+          style={{ objectFit: 'cover' }}
+          sizes="(max-width: 768px) 100vw, (max-width: 1024px) 300px, 350px"
+        />
+      </Box>
       <Text mb={3} color="brand.lightBeige">
         Matilde é{' '}
         <Text as="span" variant="semibold">

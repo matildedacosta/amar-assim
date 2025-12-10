@@ -1,15 +1,6 @@
 'use client';
-import {
-  Box,
-  Flex,
-  VStack,
-  HStack,
-  Heading,
-  Text,
-  Image,
-  IconButton,
-  Divider,
-} from '@chakra-ui/react';
+import { Box, Flex, VStack, HStack, Heading, Text, IconButton, Divider } from '@chakra-ui/react';
+import Image from 'next/image';
 import TikTokIcon from '@/assets/TikTok.icon';
 import InstagramIcon from '@/assets/Instagram.icon';
 import Menu from '@/components/Menu';
@@ -72,14 +63,24 @@ export default function Home() {
           direction={{ base: 'column', lg: 'row' }}
           width="100%"
         >
-          <Image
-            rounded="md"
-            src={'/matilde-amar-assim-cover-art.jpeg'}
-            alt="Matilde Amar Assim"
+          <Box
+            position="relative"
             width={{ base: '120px', md: '350px', lg: '500px' }}
+            height={{ base: '120px', md: '350px', lg: '500px' }}
             id="cover-image"
             data-testid="cover-image"
-          />
+            borderRadius="md"
+            overflow="hidden"
+          >
+            <Image
+              src="/matilde-amar-assim-cover-art-optimized.jpg"
+              alt="Matilde Amar Assim"
+              fill
+              style={{ objectFit: 'cover' }}
+              priority
+              sizes="(max-width: 768px) 120px, (max-width: 1024px) 350px, 500px"
+            />
+          </Box>
 
           <VStack
             id="content-section"
@@ -128,7 +129,7 @@ export default function Home() {
               width="100%"
               align="stretch"
             >
-              <Menu selectedButton={selectedButton} setSelectedButton={setSelectedButton} />
+              <Menu setSelectedButton={setSelectedButton} />
 
               <HStack
                 id="social-media-buttons-container"
@@ -210,7 +211,7 @@ export default function Home() {
             fontWeight={600}
             color="brand.darkBrown"
           >
-            Matilde apresenta "Amar Assim" - o amor que fica, na dissonância e harmonia.
+            Matilde apresenta &quot;Amar Assim&quot; - o amor que fica, na dissonância e harmonia.
           </Heading>
           <Text
             id="description-text"
@@ -218,18 +219,19 @@ export default function Home() {
             color="brand.darkBrownAlpha"
             fontSize={{ base: '0.875rem', md: '1rem', lg: '1.125rem' }}
           >
-            Depois do single "Fim do Mundo", Matilde abre um{' '}
+            Depois do single &quot;Fim do Mundo&quot;, Matilde abre um{' '}
             <Text as="span" variant="semibold">
               novo capítulo da sua jornada musical
             </Text>{' '}
-            com "Amar Assim", uma{' '}
+            com &quot;Amar Assim&quot;, uma{' '}
             <Text as="span" variant="semibold">
               balada pop em português
             </Text>{' '}
             que fala sobre amar de forma inteira - fogo e calma, risos e paciência. Com uma
             sonoridade delicada e emocional,{' '}
             <Text as="span" variant="semibold">
-              "Amar Assim" transporta-nos para um lugar de paz, de vulnerabilidade e de harmonia
+              &quot;Amar Assim&quot; transporta-nos para um lugar de paz, de vulnerabilidade e de
+              harmonia
             </Text>
             . É uma canção sobre não baixar os nossos padrões no amor, porque amar é um compromisso,
             não só com os outros mas também connosco. Ao longo dos últimos anos, entre colaborações
@@ -247,9 +249,9 @@ export default function Home() {
             mt={1}
             variant="semibold"
           >
-            "Amar Assim" chega às plataformas digitais no dia 9 de janeiro e será apresentado ao
-            vivo no concerto de estreia em Lisboa dia 23 de Janeiro no Centro Cultural de Carnide,
-            pelas 21h.
+            &quot;Amar Assim&quot; chega às plataformas digitais no dia 9 de janeiro e será
+            apresentado ao vivo no concerto de estreia em Lisboa dia 23 de Janeiro no Centro
+            Cultural de Carnide, pelas 21h.
           </Text>
         </VStack>
       </VStack>

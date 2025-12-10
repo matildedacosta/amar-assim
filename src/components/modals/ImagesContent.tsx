@@ -1,8 +1,7 @@
 import { VStack, Text, SimpleGrid, Box } from '@chakra-ui/react';
-import Image from 'next/image';
 import ScrollShadowBox from '../ScrollShadowBox';
+import DownloadableImage from '../DownloadableImage';
 
-// TODO: Optimize image files before deployment (current files are 17MB+)
 const ImagesContent = () => {
   return (
     <Box position="relative" height="100%">
@@ -25,32 +24,20 @@ const ImagesContent = () => {
           {/* First image pair + text block */}
           <VStack spacing={{ base: 2, md: 3 }} width="100%" align="start">
             <SimpleGrid columns={2} spacing={{ base: 2, md: 3 }} width="100%">
-              <Box position="relative" width="100%" height="auto">
-                <Image
-                  src="/matilde-amar-assim-bucolico.jpg"
-                  alt="Amar Assim - Bucólico"
-                  width={800}
-                  height={600}
-                  style={{
-                    width: '100%',
-                    height: 'auto',
-                    borderRadius: '6px',
-                  }}
-                />
-              </Box>
-              <Box position="relative" width="100%" height="auto">
-                <Image
-                  src="/matilde-amar-assim-paz.jpg"
-                  alt="Amar Assim - Paz"
-                  width={800}
-                  height={600}
-                  style={{
-                    width: '100%',
-                    height: 'auto',
-                    borderRadius: '6px',
-                  }}
-                />
-              </Box>
+              <DownloadableImage
+                optimizedSrc="/matilde-amar-assim-bucolico-optimized.jpg"
+                originalSrc="/downloads/matilde-amar-assim-bucolico.jpg"
+                alt="Amar Assim - Bucólico"
+                width={800}
+                height={600}
+              />
+              <DownloadableImage
+                optimizedSrc="/matilde-amar-assim-paz-optimized.jpg"
+                originalSrc="/downloads/matilde-amar-assim-paz.jpg"
+                alt="Amar Assim - Paz"
+                width={800}
+                height={600}
+              />
             </SimpleGrid>
 
             <Text color="brand.lightBeige">Um lugar de paz, de vulnerabilidade e de harmonia.</Text>
@@ -59,32 +46,20 @@ const ImagesContent = () => {
           {/* Second image pair + text block */}
           <VStack spacing={{ base: 2, md: 3 }} width="100%" align="start">
             <SimpleGrid columns={2} spacing={{ base: 2, md: 3 }} width="100%">
-              <Box position="relative" width="100%" height="auto">
-                <Image
-                  src="/matilde-amar-assim-vinho.JPG"
-                  alt="Amar Assim - Vinho"
-                  width={800}
-                  height={600}
-                  style={{
-                    width: '100%',
-                    height: 'auto',
-                    borderRadius: '6px',
-                  }}
-                />
-              </Box>
-              <Box position="relative" width="100%" height="auto">
-                <Image
-                  src="/matilde-amar-assim-espelho.JPG"
-                  alt="Amar Assim - Espelho"
-                  width={800}
-                  height={600}
-                  style={{
-                    width: '100%',
-                    height: 'auto',
-                    borderRadius: '6px',
-                  }}
-                />
-              </Box>
+              <DownloadableImage
+                optimizedSrc="/matilde-amar-assim-vinho-optimized.jpg"
+                originalSrc="/downloads/matilde-amar-assim-vinho.JPG"
+                alt="Amar Assim - Vinho"
+                width={800}
+                height={600}
+              />
+              <DownloadableImage
+                optimizedSrc="/matilde-amar-assim-espelho-optimized.jpg"
+                originalSrc="/downloads/matilde-amar-assim-espelho.JPG"
+                alt="Amar Assim - Espelho"
+                width={800}
+                height={600}
+              />
             </SimpleGrid>
 
             <Text color="brand.lightBeige">

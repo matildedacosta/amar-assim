@@ -19,7 +19,7 @@ const AboutSongContent = () => {
         controlsList="nodownload noplaybackrate"
         onContextMenu={(e: React.MouseEvent) => e.preventDefault()}
         width="100%"
-        src="/audio/matilde-amar-assim-master.wav"
+        src="/audio/matilde-amar-assim-master.m4a"
         sx={{
           width: '100%',
           '&::-webkit-media-controls-panel': {
