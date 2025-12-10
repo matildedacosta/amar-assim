@@ -8,8 +8,8 @@ const AboutMatildeContent = () => {
       id="about-matilde-container"
       data-testid="about-matilde-container"
       overflowY="auto"
-      maxHeight="100vh"
       fontSize={{ base: '0.75rem', md: '0.875rem', lg: '1rem' }}
+      height={{ base: '85vh', lg: '60vh' }}
     >
       <Box
         float={{ base: 'none', md: 'left' }}
