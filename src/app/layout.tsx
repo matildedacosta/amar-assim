@@ -28,7 +28,7 @@ const montserrat = Montserrat({
 export const metadata: Metadata = {
   title: 'Matilde - Amar Assim',
   description:
-    'O amor que fica, na dissonância e harmonia. Nova canção de Matilde, estreia dia 9 de janeiro de 2026.',
+    'O amor que fica, na dissonância e harmonia. Nova canção de Matilde, disponível dia 9 de janeiro de 2026.',
   openGraph: {
     title: 'Matilde - Amar Assim',
     description: 'O amor que fica, na dissonância e harmonia.',
