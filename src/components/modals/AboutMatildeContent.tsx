@@ -9,7 +9,7 @@ const AboutMatildeContent = () => {
       data-testid="about-matilde-container"
       overflowY="auto"
       fontSize={{ base: '0.75rem', md: '0.875rem', lg: '1rem' }}
-      height={{ base: '85vh', lg: '60vh' }}
+      height={{ base: '75vh', lg: '60vh' }}
     >
       <Box
         float={{ base: 'none', md: 'left' }}

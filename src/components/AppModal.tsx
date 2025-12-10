@@ -39,7 +39,7 @@ const AppModal = ({ isOpen, onClose, title, children }: AppModalProps) => {
         id="app-modal"
         data-testid="app-modal"
         bg="brand.darkBrown"
-        maxH={{ base: '100vh', lg: '85vh' }}
+        maxH={{ base: '90vh', md: '90vh', lg: '85vh' }}
       >
         <ModalHeader
           id="app-modal-header"
