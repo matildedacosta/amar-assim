@@ -12,6 +12,7 @@ import ImagesContent from '@/components/modals/ImagesContent';
 import ContactsContent from '@/components/modals/ContactsContent';
 import CreditsContent from '@/components/modals/CreditsContent';
 import DownloadableImage from '@/components/DownloadableImage';
+import Footer from '@/components/Footer';
 
 export default function Home() {
   const [selectedButton, setSelectedButton] = useState<MenuButtonId | undefined>(undefined);
@@ -50,6 +51,7 @@ export default function Home() {
         mx="auto"
         px={{ base: 10, md: 24, lg: 50 }}
         py={{ base: 9, md: 8 }}
+        pb={{ base: '6rem', md: '4rem' }}
         spacing={{ base: 2.5, md: 4, lg: 6 }}
       >
         {/* Upper Section: Cover Art + Title + Menu + Social Media */}
@@ -251,6 +253,7 @@ export default function Home() {
           </Text>
         </VStack>
       </VStack>
+      <Footer />
     </Box>
   );
 }

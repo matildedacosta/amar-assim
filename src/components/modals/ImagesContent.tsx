@@ -77,9 +77,14 @@ const ImagesContent = () => {
         py={3}
         px={4}
       >
-        <Text color="brand.lightBeige" fontSize="0.75rem" textAlign="center">
-          Photography by Stories by Beatriz
-        </Text>
+        <VStack spacing={1}>
+          <Text color="brand.lightBeige" fontSize="0.75rem" textAlign="center">
+            Disponível para uso promocional e editorial
+          </Text>
+          <Text color="brand.lightBeige" fontSize="0.75rem" textAlign="center">
+            Photography by Stories by Beatriz
+          </Text>
+        </VStack>
       </Box>
     </Box>
   );
