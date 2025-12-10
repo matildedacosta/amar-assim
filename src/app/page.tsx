@@ -64,7 +64,7 @@ export default function Home() {
           width="100%"
         >
           <Box
-            width={{ base: '120px', md: '350px', lg: '500px' }}
+            width={{ base: '250px', md: '350px', lg: '500px' }}
             id="cover-image"
             data-testid="cover-image"
           >
@@ -98,7 +98,7 @@ export default function Home() {
                 variant="benguiat"
                 id="main-title"
                 data-testid="main-title"
-                fontSize={{ base: '1.5rem', md: '2.25rem', lg: '2.875rem' }}
+                fontSize={{ base: '2rem', md: '2.25rem', lg: '2.875rem' }}
                 fontWeight={800}
               >
                 Amar Assim
@@ -108,10 +108,11 @@ export default function Home() {
                 variant="franklinGothic"
                 id="subtitle"
                 data-testid="subtitle"
-                fontSize={{ base: '0.875rem', md: '0.875rem', lg: '1.125rem' }}
+                fontSize={{ base: '1rem', md: '0.875rem', lg: '1.125rem' }}
                 fontWeight="normal"
                 color="brand.darkBrownAlpha"
                 textTransform="uppercase"
+                textAlign="center"
               >
                 O amor que fica, na dissonância e harmonia.
               </Heading>
@@ -212,7 +213,7 @@ export default function Home() {
             id="description-text"
             data-testid="description-text"
             color="brand.darkBrownAlpha"
-            fontSize={{ base: '0.875rem', md: '1rem', lg: '1.125rem' }}
+            fontSize={{ base: '0.8rem', md: '1rem', lg: '1.125rem' }}
           >
             Depois do single &quot;Fim do Mundo&quot;, Matilde abre um{' '}
             <Text as="span" variant="semibold">
@@ -240,7 +241,7 @@ export default function Home() {
           </Text>
           <Text
             color="brand.darkBrownAlpha"
-            fontSize={{ base: '0.875rem', md: '1rem', lg: '1.125rem' }}
+            fontSize={{ base: '0.8rem', md: '1rem', lg: '1.125rem' }}
             mt={1}
             variant="semibold"
           >
