@@ -168,9 +168,9 @@ Tested on latest versions of Chrome, Firefox, Safari, and Edge.
 
 **Developer:** [Matilde da Costa](https://your-portfolio-link.com)
 
-**Design:** Matilde da Costa & Beatriz Costa
+**Design:** Matilde da Costa & Stories by Beatriz
 
-**Cover Art:** Beatriz Costa
+**Cover Art:** Stories by Beatriz
 
 ## License
 

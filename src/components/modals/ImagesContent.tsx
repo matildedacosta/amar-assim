@@ -82,7 +82,7 @@ const ImagesContent = () => {
         px={4}
       >
         <Text color="brand.lightBeige" fontSize="0.75rem" textAlign="center">
-          Photography by Beatriz Costa
+          Photography by Stories by Beatriz
         </Text>
       </Box>
     </Box>

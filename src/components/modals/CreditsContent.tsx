@@ -12,7 +12,7 @@ const CreditsContent = () => {
     { id: 'credit-music', role: 'Música:', name: 'Matilde & Afonso Marques' },
     { id: 'credit-production', role: 'Produção:', name: 'Afonso Marques' },
     { id: 'credit-mix-master', role: 'Mix & Master:', name: 'Afonso Marques' },
-    { id: 'credit-cover-art', role: 'Cover Art:', name: 'Beatriz Costa' },
+    { id: 'credit-cover-art', role: 'Cover Art:', name: 'Stories by Beatriz' },
   ];
 
   return (

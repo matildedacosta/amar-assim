@@ -1,6 +1,5 @@
 'use client';
 import { Box, Flex, VStack, HStack, Heading, Text, IconButton, Divider } from '@chakra-ui/react';
-import Image from 'next/image';
 import TikTokIcon from '@/assets/TikTok.icon';
 import InstagramIcon from '@/assets/Instagram.icon';
 import Menu from '@/components/Menu';
@@ -12,6 +11,7 @@ import AboutSongContent from '@/components/modals/AboutSongContent';
 import ImagesContent from '@/components/modals/ImagesContent';
 import ContactsContent from '@/components/modals/ContactsContent';
 import CreditsContent from '@/components/modals/CreditsContent';
+import DownloadableImage from '@/components/DownloadableImage';
 
 export default function Home() {
   const [selectedButton, setSelectedButton] = useState<MenuButtonId | undefined>(undefined);
@@ -64,21 +64,16 @@ export default function Home() {
           width="100%"
         >
           <Box
-            position="relative"
             width={{ base: '120px', md: '350px', lg: '500px' }}
-            height={{ base: '120px', md: '350px', lg: '500px' }}
             id="cover-image"
             data-testid="cover-image"
-            borderRadius="md"
-            overflow="hidden"
           >
-            <Image
-              src="/matilde-amar-assim-cover-art-optimized.jpg"
+            <DownloadableImage
+              optimizedSrc="/matilde-amar-assim-cover-art-optimized.jpg"
+              originalSrc="/downloads/matilde-amar-assim-cover-art.jpeg"
               alt="Matilde Amar Assim"
-              fill
-              style={{ objectFit: 'cover' }}
-              priority
-              sizes="(max-width: 768px) 120px, (max-width: 1024px) 350px, 500px"
+              width={500}
+              height={500}
             />
           </Box>
 
