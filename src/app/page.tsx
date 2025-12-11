@@ -2,6 +2,8 @@
 import { Box, Flex, VStack, HStack, Heading, Text, IconButton, Divider } from '@chakra-ui/react';
 import TikTokIcon from '@/assets/TikTok.icon';
 import InstagramIcon from '@/assets/Instagram.icon';
+import SpotifyIcon from '@/assets/Spotify.icon';
+import YouTubeIcon from '@/assets/YouTube.icon';
 import Menu from '@/components/Menu';
 import { MENU_ITEMS, MenuButtonId } from '@/config/menuConfig';
 import { useState } from 'react';
@@ -161,6 +163,42 @@ export default function Home() {
                   data-testid="tiktok-button"
                   as="a"
                   href="https://tiktok.com/@matildenalua"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  padding={0}
+                  minW="auto"
+                  minH="auto"
+                  height="auto"
+                  width="auto"
+                  color="brand.darkBrown"
+                  _hover={{ bg: 'transparent', color: 'brand.veryDarkBrown' }}
+                />{' '}
+                <IconButton
+                  aria-label="Spotify"
+                  icon={<SpotifyIcon size={{ base: '12px', md: '20px', lg: '20px' }} />}
+                  variant="ghost"
+                  id="spotify-button"
+                  data-testid="spotify-button"
+                  as="a"
+                  href="https://open.spotify.com/artist/6k5suR9VW94cqebhOpwNvy?si=ThjaGrRCSeWaNELFeQK6Uw"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  padding={0}
+                  minW="auto"
+                  minH="auto"
+                  height="auto"
+                  width="auto"
+                  color="brand.darkBrown"
+                  _hover={{ bg: 'transparent', color: 'brand.veryDarkBrown' }}
+                />
+                <IconButton
+                  aria-label="YouTube"
+                  icon={<YouTubeIcon size={{ base: '12px', md: '20px', lg: '20px' }} />}
+                  variant="ghost"
+                  id="youtube-button"
+                  data-testid="youtube-button"
+                  as="a"
+                  href="https://www.youtube.com/@matildenalua"
                   target="_blank"
                   rel="noopener noreferrer"
                   padding={0}
