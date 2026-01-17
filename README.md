@@ -223,7 +223,7 @@ Tested on latest versions of Chrome, Firefox, Safari, and Edge.
 
 ## License
 
-© 2025 Matilde. All rights reserved.
+© 2026 Matilde. All rights reserved.
 
 This is a private project. Unauthorized copying, distribution, or use of this code is strictly prohibited.
 

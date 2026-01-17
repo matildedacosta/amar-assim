@@ -35,7 +35,7 @@ const Footer = () => {
             color="brand.darkBrown"
             textAlign={{ base: 'center', md: 'left' }}
           >
-            © 2025 Matilde Costa. Todos os direitos reservados. Fotografia por Stories by Beatriz
+            © 2026 Matilde Costa. Todos os direitos reservados. Fotografia por Stories by Beatriz
           </Text>
           <Link
             fontSize={{ base: '0.625rem', md: '0.75rem' }}
