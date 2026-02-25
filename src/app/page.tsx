@@ -285,7 +285,7 @@ export default function Home() {
             mt={1}
             variant="semibold"
           >
-            &quot;Amar Assim&quot; chega às plataformas digitais no dia 9 de janeiro e será
+            &quot;Amar Assim&quot; chegou às plataformas digitais no dia 9 de janeiro e foi
             apresentado ao vivo no concerto de estreia em Lisboa dia 23 de Janeiro no Centro
             Cultural de Carnide, pelas 21h.
           </Text>
