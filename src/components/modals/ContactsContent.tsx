@@ -15,12 +15,6 @@ const ContactsContent = () => {
         </Text>
         <Text color="brand.lightBeige">matilde.artistmanagement@gmail.com</Text>
       </HStack>
-      <HStack spacing={2} id="phone-contact" data-testid="phone-contact">
-        <Text variant="semibold" color="brand.lightBeige">
-          telemóvel:
-        </Text>
-        <Text color="brand.lightBeige">+351 913 598 013</Text>
-      </HStack>
     </VStack>
   );
 };
