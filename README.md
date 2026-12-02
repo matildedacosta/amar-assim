@@ -2,10 +2,9 @@
 
 Promotional website for **"Amar Assim"**, a Portuguese pop ballad by Matilde, built to bring listeners and press everything they need in one place: the song, the story behind it, credits and a downloadable press kit.
 
-**Live site:** [add your Vercel URL here]
+**Live site:** https://amar-assim.matildenalua.com/
 
-![Amar Assim website preview](public/preview.png)
-<!-- Add a screenshot of the hero at public/preview.png -->
+<img width="1509" height="762" alt="Captura de ecrã 2026-11-15, às 18 02 45" src="https://github.com/user-attachments/assets/ed287764-8dff-4b67-849b-aefe9ebbc251" />
 
 ---
 
